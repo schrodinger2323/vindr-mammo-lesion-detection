@@ -1,0 +1,55 @@
+# Restricted and generated datasets
+dataset/
+datasets/
+prepared_datasets/
+**/images/
+**/labels/
+*.dcm
+*.dicom
+*.ima
+
+# Model weights and large experiment artifacts
+*.pt
+*.pth
+*.ckpt
+weights/
+runs/
+experiments_final/*/train/
+experiments_final/*/predictions/
+experiments_final/*/ultralytics_train/
+
+# Patient-level or qualitative outputs
+**/qualitative*.png
+**/prediction_grid*.png
+**/correct_detection*.png
+**/fp_fn*.png
+**/mammogram*.png
+
+# Credentials and local settings
+.env
+*.env
+credentials.json
+kaggle.json
+.netrc
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary and archive files
+*.tmp
+*.log
+*.zip
+*.tar
+*.tar.gz

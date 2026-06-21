@@ -1,0 +1,24 @@
+name: vindr-mammo-detection
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy>=1.24
+  - pandas>=2.0
+  - pillow>=10
+  - matplotlib>=3.7
+  - pyyaml>=6
+  - tqdm>=4.66
+  - pydicom>=2.4
+  - opencv>=4.8
+  - scikit-learn>=1.3
+  - jupyter
+  - ipykernel
+  - pip:
+      - albumentations>=1.4,<3
+      - ultralytics>=8.3,<9
+      - pycocotools>=2.0.7,<3
+# Install the PyTorch/CUDA combination appropriate for the target machine.

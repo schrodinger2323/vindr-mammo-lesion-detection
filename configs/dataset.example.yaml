@@ -1,0 +1,9 @@
+# Example only. Training scripts create data_final.yaml automatically in the local work copy.
+path: /absolute/path/to/target2class_subset_v2_medium_balanced_raw_png_2class
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names:
+  0: Mass
+  1: Suspicious Calcification

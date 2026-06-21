@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this software and the VinDr-Mammo dataset paper."
+title: "VinDr-Mammo Lesion Detection"
+type: software
+authors:
+  - family-names: "Çadırcı"
+    given-names: "Hacer"
+version: 1.0.0
+date-released: 2026-06-21
+license: MIT
+keywords:
+  - mammography
+  - object detection
+  - medical imaging
+  - YOLOv8
+  - Faster R-CNN
+  - VinDr-Mammo
+references:
+  - type: article
+    title: "VinDr-Mammo: A large-scale benchmark dataset for computer-aided diagnosis in full-field digital mammography"
+    authors:
+      - family-names: "Nguyen"
+        given-names: "H. T."
+    journal: "Scientific Data"
+    year: 2023
+    volume: 10
+    issue: 1
+    start: 277
+    doi: "10.1038/s41597-023-02100-7"

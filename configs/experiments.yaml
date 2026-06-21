@@ -1,0 +1,28 @@
+seed: 42
+primary_metric: mAP50-95
+checkpoint_selection: validation_mAP50-95
+threshold_selection: validation_macro_f1
+common_ground_truth: raw_png_coco
+
+experiments:
+  yolov8s_raw_png:
+    model_family: yolov8s
+    variant: raw
+    epochs: 100
+    patience: 20
+    batch_size: 8
+    input_size: 640
+
+  fasterrcnn_resnet50_fpn_raw_png:
+    model_family: fasterrcnn
+    variant: raw
+    epochs: 50
+    patience: 10
+    batch_size: 2
+    min_size: 800
+    max_size: 1333
+
+  fasterrcnn_resnet50_fpn_crop_clahe:
+    model_family: fasterrcnn
+    variant: crop_clahe
+    selected_from_raw_validation: true
